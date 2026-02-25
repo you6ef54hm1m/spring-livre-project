@@ -1,0 +1,31 @@
+ <!DOCTYPE html> 
+<html xmlns:th="http://www.thymeleaf.org"> 
+<link rel="stylesheet" type="text/css" 
+href="webjars/bootstrap/4.3.1/css/bootstrap.min.css" /> 
+<head> 
+<meta charset="utf-8"> 
+<title>Liste des Livres</title> 
+</head> 
+<body> 
+<div class="container mt-5"> 
+<div class="card"> 
+  <div class="card-header"> 
+    Liste des Livres 
+  </div> 
+  <div class="card-body"> 
+        
+      <table class="table table-striped"> 
+        <tr> 
+          <th>ID</th><th>Nom Livre</th><th>Prix</th> 
+         </tr>   
+           <tr th:each="l:${produits}"> 
+              <td th:text="${l.idLivre}"></td> 
+              <td th:text="${l.nomLivre}"></td> 
+              <td th:text="${l.prixLivre}"></td>     
+           </tr>              
+      </table> 
+  </div> 
+</div> 
+</div> 
+</body> 
+</html> 
